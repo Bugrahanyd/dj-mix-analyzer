@@ -50,3 +50,6 @@ obj/
 *.pth
 *.bin
 *.param
+
+# README ekran goruntuleri
+!docs/*.webp
